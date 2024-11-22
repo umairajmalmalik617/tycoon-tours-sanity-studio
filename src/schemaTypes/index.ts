@@ -6,16 +6,19 @@ import infoSection from './objects/infoSection'
 import settings from './singletons/settings'
 import link from './objects/link'
 import blockContent from './objects/blockContent'
+import navbar from './v0 schema/navbar'
 
 // Export an array of all the schema types.  This is used in the Sanity Studio configuration. https://www.sanity.io/docs/schema-types
 
 export const schemaTypes = [
   // Singletons
   settings,
+  navbar,
   // Documents
   page,
   post,
   person,
+
   // Objects
   blockContent,
   infoSection,

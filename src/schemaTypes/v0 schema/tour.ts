@@ -1,0 +1,67 @@
+export default {
+  name: 'tour',
+  title: 'Tour',
+  type: 'document',
+  fields: [
+    { name: 'title', type: 'string', title: 'Tour Title', validation: Rule => Rule.required() },
+    { name: 'slug', type: 'slug', title: 'Slug', options: { source: 'title' }, validation: Rule => Rule.required() },
+    { name: 'mainImage', type: 'image', title: 'Main Image', options: { hotspot: true }, validation: Rule => Rule.required() },
+    { name: 'images', type: 'array', title: 'Gallery Images', of: [{ type: 'image', options: { hotspot: true } }], validation: Rule => Rule.required().min(3) },
+    { name: 'duration', type: 'string', title: 'Duration', validation: Rule => Rule.required() },
+    { name: 'startLocation', type: 'string', title: 'Starting Location', validation: Rule => Rule.required() },
+    { name: 'endLocation', type: 'string', title: 'Ending Location', validation: Rule => Rule.required() },
+    { name: 'groupSize', type: 'string', title: 'Group Size', validation: Rule => Rule.required() },
+    { name: 'difficulty', type: 'string', title: 'Difficulty Level', validation: Rule => Rule.required() },
+    { name: 'price', type: 'number', title: 'Price', validation: Rule => Rule.required().min(0) },
+    { name: 'description', type: 'text', title: 'Description', validation: Rule => Rule.required() },
+    {
+      name: 'itinerary',
+      title: 'Itinerary',
+      type: 'array',
+      of: [
+        {
+          type: 'object',
+          fields: [
+            { name: 'day', type: 'number', title: 'Day', validation: Rule => Rule.required().min(1) },
+            { name: 'title', type: 'string', title: 'Title', validation: Rule => Rule.required() },
+            { name: 'description', type: 'text', title: 'Description', validation: Rule => Rule.required() },
+          ],
+        },
+      ],
+      validation: Rule => Rule.required().min(1),
+    },
+    { name: 'mapUrl', type: 'url', title: 'Map URL', validation: Rule => Rule.required() },
+    {
+      name: 'included',
+      title: 'What\'s Included',
+      type: 'array',
+      of: [{ type: 'string' }],
+      validation: Rule => Rule.required().min(1),
+    },
+    {
+      name: 'notIncluded',
+      title: 'What\'s Not Included',
+      type: 'array',
+      of: [{ type: 'string' }],
+      validation: Rule => Rule.required().min(1),
+    },
+    {
+      name: 'availableDates',
+      title: 'Available Dates',
+      type: 'array',
+      of: [{ type: 'date' }],
+      validation: Rule => Rule.required().min(1),
+    },
+    {
+      name: 'seo',
+      title: 'SEO',
+      type: 'object',
+      fields: [
+        { name: 'title', type: 'string', title: 'Meta Title', validation: Rule => Rule.required() },
+        { name: 'description', type: 'text', title: 'Meta Description', validation: Rule => Rule.required() },
+        { name: 'keywords', type: 'array', of: [{ type: 'string' }], title: 'Keywords', validation: Rule => Rule.required() },
+      ],
+      validation: Rule => Rule.required(),
+    },
+  ],
+}
