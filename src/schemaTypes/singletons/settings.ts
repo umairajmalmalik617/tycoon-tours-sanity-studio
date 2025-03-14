@@ -6,10 +6,20 @@ export default defineType({
   title: 'Site Settings',
   type: 'document',
   icon: CogIcon,
+  // Make it a singleton
+
+  // Always use "siteSettings" as the document ID
+  initialValue: {
+    _id: 'siteSettings',
+  },
   groups: [
     {
       name: 'contact',
       title: 'Contact Information',
+    },
+    {
+      name: 'location',
+      title: 'Location & Hours',
     },
     {
       name: 'social',
@@ -52,6 +62,56 @@ export default defineType({
       type: 'string',
       group: 'contact',
       validation: (Rule) => Rule.email(),
+    }),
+
+    // Location & Hours
+    defineField({
+      name: 'openingHours',
+      title: 'Opening Hours',
+      type: 'object',
+      group: 'location',
+      fields: [
+        {
+          name: 'weekdayHours',
+          title: 'Monday to Friday',
+          type: 'string',
+          description: 'E.g. 9:00 AM - 6:00 PM',
+          initialValue: '9:00 AM - 6:00 PM',
+        },
+        {
+          name: 'saturdayHours',
+          title: 'Saturday',
+          type: 'string',
+          description: 'E.g. 10:00 AM - 4:00 PM or Closed',
+          initialValue: '10:00 AM - 4:00 PM',
+        },
+        {
+          name: 'sundayHours',
+          title: 'Sunday',
+          type: 'string',
+          description: 'E.g. 11:00 AM - 3:00 PM or Closed',
+          initialValue: 'Closed',
+        },
+      ],
+    }),
+    defineField({
+      name: 'googleMapsEmbed',
+      title: 'Google Maps Embed URL',
+      type: 'url',
+      group: 'location',
+      description: 'The URL from Google Maps embed iframe src attribute',
+      validation: (Rule) =>
+        Rule.uri({
+          scheme: ['https'],
+        }).custom((url) => {
+          if (!url) return true // Allow empty values
+          if (url.includes('google.com/maps/embed')) {
+            return true
+          }
+          return 'Please enter a valid Google Maps embed URL'
+        }),
+      initialValue:
+        'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2234.2754432428226!2d-3.1927852000000003!3d55.9497738!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4887c78615f60079%3A0x9a0f5088886ef1e!2sEdinburgh%20Castle!5e0!3m2!1sen!2suk!4v1679017250875!5m2!1sen!2suk',
     }),
 
     // Social Media Links
