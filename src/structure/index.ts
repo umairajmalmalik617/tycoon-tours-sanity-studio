@@ -1,4 +1,4 @@
-import {CogIcon} from '@sanity/icons'
+import {CogIcon, HomeIcon} from '@sanity/icons'
 
 /**
  * Structure builder is useful whenever you want to control how documents are grouped and
@@ -6,20 +6,27 @@ import {CogIcon} from '@sanity/icons'
  * Learn more: https://www.sanity.io/docs/structure-builder-introduction
  */
 
-export const structure = (S: any) =>
+export const structure = (S) =>
   S.list()
     .title('Website Content')
     .items([
-      // Filter out "AI Assist Context" and "Settings" content from the list of content types
+      // Filter out singletons from the main list
       ...S.documentTypeListItems().filter(
-        (listItem: any) =>
-          !['settings', 'navbar', 'assist.instruction.context'].includes(listItem.getId()),
+        (listItem) =>
+          !['settings', 'navbar', 'homePage', 'assist.instruction.context'].includes(
+            listItem.getId(),
+          ),
       ),
-      // Manually add the Settings Singleton in order to view/edit the one particular document for Settings.  Learn more about Singletons: https://www.sanity.io/docs/create-a-link-to-a-single-edit-page-in-your-main-document-type-list
+
+      // Add home page singleton
+      S.listItem()
+        .title('Home Page')
+        .child(S.document().schemaType('homePage').documentId('homePage'))
+        .icon(HomeIcon),
+
+      // Add site settings singleton
       S.listItem()
         .title('Site Settings')
         .child(S.document().schemaType('settings').documentId('siteSettings'))
         .icon(CogIcon),
-
-      S.listItem().title('NavBar').child(S.document().schemaType('navbar').documentId('navbar')),
     ])
