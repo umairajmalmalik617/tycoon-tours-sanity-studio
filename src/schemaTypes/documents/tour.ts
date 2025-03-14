@@ -6,12 +6,44 @@ export default defineType({
   title: 'Tour',
   type: 'document',
   icon: InfoFilledIcon,
+
+  // Define groups for visual organization
+  groups: [
+    {
+      name: 'basic',
+      title: 'Basic Information',
+      default: true,
+    },
+    {
+      name: 'media',
+      title: 'Media & Images',
+    },
+    {
+      name: 'locations',
+      title: 'Locations & Pickup Points',
+    },
+    {
+      name: 'features',
+      title: 'Highlights & Features',
+    },
+    {
+      name: 'schedule',
+      title: 'Schedule & Dates',
+    },
+    {
+      name: 'inclusions',
+      title: 'Inclusions & Policies',
+    },
+  ],
+
   fields: [
+    // Basic Information
     defineField({
       name: 'name',
       title: 'Tour Name',
       type: 'string',
       validation: (Rule) => Rule.required(),
+      group: 'basic',
     }),
     defineField({
       name: 'slug',
@@ -19,6 +51,7 @@ export default defineType({
       type: 'slug',
       options: {source: 'name'},
       validation: (Rule) => Rule.required(),
+      group: 'basic',
     }),
     defineField({
       name: 'description',
@@ -26,6 +59,7 @@ export default defineType({
       type: 'text',
       rows: 3,
       validation: (Rule) => Rule.required(),
+      group: 'basic',
     }),
     defineField({
       name: 'duration',
@@ -33,6 +67,7 @@ export default defineType({
       type: 'string',
       validation: (Rule) => Rule.required(),
       description: 'e.g., "3 Days"',
+      group: 'basic',
     }),
     defineField({
       name: 'price',
@@ -40,12 +75,14 @@ export default defineType({
       type: 'number',
       validation: (Rule) => Rule.required().min(0),
       description: 'Price per person in GBP',
+      group: 'basic',
     }),
     defineField({
       name: 'maxPersons',
       title: 'Max Persons',
       type: 'number',
       validation: (Rule) => Rule.required().min(1).integer(),
+      group: 'basic',
     }),
     defineField({
       name: 'popular',
@@ -53,7 +90,10 @@ export default defineType({
       type: 'boolean',
       description: 'Mark this tour as popular',
       initialValue: false,
+      group: 'basic',
     }),
+
+    // Media & Images
     defineField({
       name: 'coverImage',
       title: 'Cover Image',
@@ -70,6 +110,7 @@ export default defineType({
           description: 'Important for SEO and accessibility',
         },
       ],
+      group: 'media',
     }),
     defineField({
       name: 'gallery',
@@ -77,8 +118,10 @@ export default defineType({
       type: 'array',
       of: [{type: 'image', options: {hotspot: true}}],
       validation: (Rule) => Rule.min(2),
+      group: 'media',
     }),
-    // Updated startLocation with mapLink
+
+    // Locations
     defineField({
       name: 'startLocation',
       title: 'Starting Location',
@@ -104,8 +147,8 @@ export default defineType({
         },
       ],
       validation: (Rule) => Rule.required(),
+      group: 'locations',
     }),
-    // Updated endLocation with mapLink
     defineField({
       name: 'endLocation',
       title: 'Ending Location',
@@ -131,8 +174,8 @@ export default defineType({
         },
       ],
       validation: (Rule) => Rule.required(),
+      group: 'locations',
     }),
-    // Updated pickupPoints with mapLink
     defineField({
       name: 'pickupPoints',
       title: 'Pickup Points',
@@ -172,13 +215,17 @@ export default defineType({
           },
         },
       ],
+      group: 'locations',
     }),
+
+    // Features & Highlights
     defineField({
       name: 'highlights',
       title: 'Tour Highlights',
       type: 'array',
       of: [{type: 'string'}],
       validation: (Rule) => Rule.required().min(1),
+      group: 'features',
     }),
     defineField({
       name: 'features',
@@ -214,20 +261,27 @@ export default defineType({
           },
         },
       ],
+      group: 'features',
     }),
+
+    // Schedule
     defineField({
       name: 'departureDates',
       title: 'Departure Dates',
       type: 'array',
       of: [{type: 'date'}],
       validation: (Rule) => Rule.min(1),
+      group: 'schedule',
     }),
+
+    // Inclusions & Policies
     defineField({
       name: 'included',
       title: "What's Included",
       type: 'array',
       of: [{type: 'string'}],
       validation: (Rule) => Rule.min(1),
+      group: 'inclusions',
     }),
     defineField({
       name: 'notIncluded',
@@ -235,12 +289,14 @@ export default defineType({
       type: 'array',
       of: [{type: 'string'}],
       validation: (Rule) => Rule.min(1),
+      group: 'inclusions',
     }),
     defineField({
       name: 'cancellationPolicy',
       title: 'Cancellation Policy',
       type: 'text',
       rows: 3,
+      group: 'inclusions',
     }),
   ],
   initialValue: {

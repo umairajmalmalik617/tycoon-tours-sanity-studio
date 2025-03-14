@@ -7,6 +7,39 @@ export default defineType({
   type: 'document',
   icon: HomeIcon,
 
+  // Define groups to organize fields
+  groups: [
+    {
+      name: 'hero',
+      title: 'Hero Section',
+      default: true,
+    },
+    {
+      name: 'destinations',
+      title: 'Featured Destinations',
+    },
+    {
+      name: 'tours',
+      title: 'Popular Tours',
+    },
+    {
+      name: 'features',
+      title: 'Why Choose Us',
+    },
+    {
+      name: 'stats',
+      title: 'Stats Section',
+    },
+    {
+      name: 'testimonials',
+      title: 'Testimonials',
+    },
+    {
+      name: 'cta',
+      title: 'Call to Action',
+    },
+  ],
+
   fields: [
     defineField({
       name: 'title',
@@ -15,17 +48,20 @@ export default defineType({
       description: 'For internal reference only',
       initialValue: 'Home Page',
       validation: (rule) => rule.required(),
+      group: 'hero', // Assign to a group
     }),
     defineField({
       name: 'hero',
       title: 'Hero Section',
       type: 'heroSection',
       description: 'Configure the hero section that appears at the top of the home page',
+      group: 'hero', // Assign to a group
     }),
     defineField({
       name: 'featuredDestinations',
       title: 'Featured Destinations Section',
       type: 'object',
+      group: 'destinations', // Assign to a group
       fields: [
         {
           name: 'heading',
@@ -62,6 +98,7 @@ export default defineType({
       name: 'popularTours',
       title: 'Popular Tours Section',
       type: 'object',
+      group: 'tours', // Assign to a group
       fields: [
         {
           name: 'heading',
@@ -104,11 +141,11 @@ export default defineType({
         },
       ],
     }),
-    // Add Why Choose Us section
     defineField({
       name: 'whyChooseUs',
       title: 'Why Choose Us Section',
       type: 'object',
+      group: 'features', // Assign to a group
       fields: [
         {
           name: 'heading',
@@ -196,6 +233,7 @@ export default defineType({
       name: 'stats',
       title: 'Stats Section',
       type: 'object',
+      group: 'stats', // Assign to a group
       fields: [
         defineField({
           name: 'heading',
@@ -276,6 +314,7 @@ export default defineType({
       name: 'testimonials',
       title: 'Testimonials Section',
       type: 'object',
+      group: 'testimonials', // Assign to a group
       fields: [
         {
           name: 'heading',
@@ -307,6 +346,7 @@ export default defineType({
       title: 'Call to Action Section',
       type: 'callToAction',
       description: 'Configure the call-to-action section that appears on the home page',
+      group: 'cta', // Assign to a group
     }),
   ],
   preview: {
