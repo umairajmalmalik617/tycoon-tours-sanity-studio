@@ -136,7 +136,34 @@ export default defineType({
               },
             },
           ],
-          validation: (rule) => rule.max(3).error('You can only select up to 3 popular tours'),
+          validation: (rule) =>
+            rule
+              .custom(async (value, context) => {
+                const tourRefs = (value || []) as Array<{_ref?: string}>
+                const refs = tourRefs
+                  .map((item: {_ref?: string}) => item?._ref)
+                  .filter(Boolean)
+
+                if (refs.length > 3) {
+                  return 'You can only select up to 3 popular tours'
+                }
+
+                if (refs.length === 0) return true
+
+                const client = context
+                  .getClient({apiVersion: '2024-10-28'})
+                  .withConfig({perspective: 'previewDrafts'})
+                const invalidTours = await client.fetch(
+                  `*[_type == "tour" && _id in $ids && popular != true]{name}`,
+                  {ids: refs},
+                )
+
+                if (invalidTours.length > 0) {
+                  return 'Remove tours that are no longer marked as popular before publishing.'
+                }
+
+                return true
+              }),
           description: 'Select up to 3 tours marked as "popular" to feature on the home page',
         },
       ],

@@ -90,6 +90,29 @@ export default defineType({
       type: 'boolean',
       description: 'Mark this tour as popular',
       initialValue: false,
+      validation: (Rule) =>
+        Rule.custom(async (value, context) => {
+          if (value !== false) return true
+
+          const documentId = context.document?._id
+          if (!documentId) return true
+
+          const publishedId = documentId.replace(/^drafts\./, '')
+          const client = context
+            .getClient({apiVersion: '2024-10-28'})
+            .withConfig({perspective: 'previewDrafts'})
+
+          const isUsedInHomePopularTours = await client.fetch(
+            `count(*[_type == "homePage" && $tourId in popularTours.tours[]._ref]) > 0`,
+            {tourId: publishedId},
+          )
+
+          if (isUsedInHomePopularTours) {
+            return 'This tour is used in Home Page > Popular Tours. Remove it there before unmarking as popular.'
+          }
+
+          return true
+        }),
       group: 'basic',
     }),
 
