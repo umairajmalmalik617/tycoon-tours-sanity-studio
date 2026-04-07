@@ -155,5 +155,41 @@ export default defineType({
         },
       ],
     }),
+
+    // SEO & Metadata
+    defineField({
+      name: 'siteTitle',
+      title: 'Site Title',
+      type: 'string',
+      group: 'seo',
+    }),
+    defineField({
+      name: 'siteDescription',
+      title: 'Site Description',
+      type: 'text',
+      rows: 3,
+      group: 'seo',
+    }),
+    defineField({
+      name: 'ogImage',
+      title: 'Open Graph Image',
+      type: 'image',
+      group: 'seo',
+      options: {hotspot: true},
+      fields: [
+        defineField({
+          name: 'alt',
+          title: 'Alt Text',
+          type: 'string',
+        }),
+        defineField({
+          name: 'metadataBase',
+          title: 'Metadata Base URL',
+          type: 'url',
+          description: 'Optional. Example: https://www.tycoontours.com',
+          validation: (Rule) => Rule.uri({scheme: ['https', 'http']}),
+        }),
+      ],
+    }),
   ],
 })
