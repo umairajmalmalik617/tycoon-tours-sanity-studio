@@ -54,11 +54,38 @@ export default defineType({
       group: 'basic',
     }),
     defineField({
-      name: 'description',
-      title: 'Description',
+      name: 'shortDescription',
+      title: 'Short Description',
       type: 'text',
       rows: 3,
       validation: (Rule) => Rule.required(),
+      group: 'basic',
+    }),
+    defineField({
+      name: 'longDescription',
+      title: 'Long Description (Optional)',
+      type: 'array',
+      of: [
+        {
+          type: 'block',
+          marks: {
+            annotations: [
+              {
+                name: 'link',
+                type: 'object',
+                title: 'Link',
+                fields: [
+                  {
+                    name: 'href',
+                    type: 'url',
+                    title: 'URL',
+                  },
+                ],
+              },
+            ],
+          },
+        },
+      ],
       group: 'basic',
     }),
     defineField({
@@ -70,11 +97,26 @@ export default defineType({
       group: 'basic',
     }),
     defineField({
+      name: 'pricingType',
+      title: 'Pricing Type',
+      type: 'string',
+      options: {
+        list: [
+          {title: 'Per Person', value: 'perPerson'},
+          {title: 'Per Tour', value: 'perTour'},
+        ],
+        layout: 'radio',
+      },
+      initialValue: 'perPerson',
+      validation: (Rule) => Rule.required(),
+      group: 'basic',
+    }),
+    defineField({
       name: 'price',
       title: 'Price',
       type: 'number',
       validation: (Rule) => Rule.required().min(0),
-      description: 'Price per person in GBP',
+      description: 'Price in GBP, either per person or per tour based on selected pricing type.',
       group: 'basic',
     }),
     defineField({
