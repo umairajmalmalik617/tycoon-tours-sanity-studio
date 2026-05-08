@@ -12,6 +12,7 @@ import aboutPage from './singletons/aboutPage'
 import galleryPage from './singletons/galleryPage'
 import toursPage from './singletons/toursPage'
 import { servicesPage } from './singletons/servicesPage'
+import { priceGuidePage } from './singletons/priceGuidePage'
 
 // Export an array of all the schema types.  This is used in the Sanity Studio configuration. https://www.sanity.io/docs/schema-types
 
@@ -24,6 +25,7 @@ export const schemaTypes = [
   galleryPage,
   toursPage,
   servicesPage,
+  priceGuidePage,
 
   // Documents
   tour,

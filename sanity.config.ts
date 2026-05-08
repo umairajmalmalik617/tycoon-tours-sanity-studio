@@ -86,6 +86,10 @@ export default defineConfig({
             filter: `_type == "toursPage"`,
           },
           {
+            route: '/price-guide',
+            filter: `_type == "priceGuidePage"`,
+          },
+          {
             route: '/',
             filter: `_type == "homePage"`,
           },
@@ -108,6 +112,11 @@ export default defineConfig({
           servicesPage: defineLocations({
             locations: [{ title: 'Services', href: '/services' }],
             message: 'This document is used on the Services page',
+            tone: 'positive',
+          }),
+          priceGuidePage: defineLocations({
+            locations: [{ title: 'Price Guide', href: '/price-guide' }],
+            message: 'This document is used on the Price Guide page',
             tone: 'positive',
           }),
           page: defineLocations({
