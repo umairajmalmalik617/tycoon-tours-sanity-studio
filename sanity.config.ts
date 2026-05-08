@@ -66,6 +66,30 @@ export default defineConfig({
         // The Main Document Resolver API provides a method of resolving a main document from a given route or route pattern. https://www.sanity.io/docs/presentation-resolver-api#57720a5678d9
         mainDocuments: defineDocuments([
           {
+            route: '/services',
+            filter: `_type == "servicesPage"`,
+          },
+          {
+            route: '/about',
+            filter: `_type == "aboutPage"`,
+          },
+          {
+            route: '/gallery',
+            filter: `_type == "galleryPage"`,
+          },
+          {
+            route: '/contact',
+            filter: `_type == "contactPage"`,
+          },
+          {
+            route: '/tours',
+            filter: `_type == "toursPage"`,
+          },
+          {
+            route: '/',
+            filter: `_type == "homePage"`,
+          },
+          {
             route: '/:slug',
             filter: `_type == "page" && slug.current == $slug || _id == $slug`,
           },
@@ -79,6 +103,11 @@ export default defineConfig({
           settings: defineLocations({
             locations: [homeLocation],
             message: 'This document is used on all pages',
+            tone: 'positive',
+          }),
+          servicesPage: defineLocations({
+            locations: [{ title: 'Services', href: '/services' }],
+            message: 'This document is used on the Services page',
             tone: 'positive',
           }),
           page: defineLocations({

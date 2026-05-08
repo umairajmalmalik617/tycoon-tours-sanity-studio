@@ -35,6 +35,10 @@ export const structure = (S: StructureBuilder) => {
                 .icon(DocumentIcon)
                 .child(S.document().schemaType('aboutPage').documentId('aboutPage')),
               S.listItem()
+                .title('Services Page')
+                .icon(DocumentIcon)
+                .child(S.document().schemaType('servicesPage').documentId('servicesPage')),
+              S.listItem()
                 .title('Tours Page')
                 .icon(DocumentIcon)
                 .child(S.document().schemaType('toursPage').documentId('toursPage')),
