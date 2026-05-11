@@ -14,6 +14,10 @@ export default defineType({
   },
   groups: [
     {
+      name: 'features',
+      title: 'Features & Settings',
+    },
+    {
       name: 'contact',
       title: 'Contact Information',
     },
@@ -31,6 +35,16 @@ export default defineType({
     },
   ],
   fields: [
+    // Features & Settings
+    defineField({
+      name: 'enableBooking',
+      title: 'Enable Booking',
+      type: 'boolean',
+      description: 'When enabled, "Book Now" creates Stripe checkout. When disabled, it directs to contact page.',
+      group: 'features',
+      initialValue: true,
+    }),
+
     // Contact Information
     defineField({
       name: 'address',
