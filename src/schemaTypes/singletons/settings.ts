@@ -44,6 +44,22 @@ export default defineType({
       group: 'features',
       initialValue: true,
     }),
+    defineField({
+      name: 'siteStatus',
+      title: 'Site Status',
+      type: 'string',
+      description: 'Control the visibility and status of the website.',
+      group: 'features',
+      options: {
+        list: [
+          {title: 'Live', value: 'live'},
+          {title: 'Under Development', value: 'development'},
+          {title: 'Under Maintenance', value: 'maintenance'},
+        ],
+        layout: 'radio',
+      },
+      initialValue: 'development',
+    }),
 
     // Contact Information
     defineField({
