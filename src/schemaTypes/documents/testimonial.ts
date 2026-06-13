@@ -40,10 +40,7 @@ export default defineType({
     defineField({
       name: 'image',
       title: 'Customer Image',
-      type: 'image',
-      options: {
-        hotspot: true,
-      },
+      type: 'customImage',
       description: 'Optional profile picture of the customer',
     }),
     defineField({

@@ -47,10 +47,7 @@ export default defineType({
     defineField({
       name: 'heroBackgroundImage',
       title: 'Hero Background Image',
-      type: 'image',
-      options: {
-        hotspot: true,
-      },
+      type: 'customImage',
       group: 'hero',
       description: 'Background image for the hero section',
     }),
@@ -189,10 +186,7 @@ export default defineType({
             {
               name: 'image',
               title: 'Photo',
-              type: 'image',
-              options: {
-                hotspot: true,
-              },
+              type: 'customImage',
               validation: (Rule) => Rule.required(),
             },
             {

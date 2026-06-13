@@ -22,12 +22,33 @@ export default defineType({
       initialValue: 'Experience authentic Scottish adventures with our expert local guides',
     }),
     defineField({
+      name: 'mediaType',
+      title: 'Hero Media Type',
+      type: 'string',
+      options: {
+        list: [
+          {title: 'Looping Video', value: 'video'},
+          {title: 'Static Image', value: 'image'},
+        ],
+        layout: 'radio',
+      },
+      initialValue: 'video',
+      description: 'Choose whether to display a video or a static image in the background',
+    }),
+    defineField({
+      name: 'heroImage',
+      title: 'Hero Image',
+      type: 'customImage',
+      description: 'Shown as the static hero OR as a fallback while the video loads',
+    }),
+    defineField({
       name: 'desktopVideo',
       title: 'Desktop Hero Video',
       type: 'file',
       options: {
         accept: 'video/*',
       },
+      hidden: ({parent}) => parent?.mediaType === 'image',
       description: 'Upload the desktop version of the hero video (16:9 recommended)',
     }),
     defineField({
@@ -37,32 +58,15 @@ export default defineType({
       options: {
         accept: 'video/*',
       },
+      hidden: ({parent}) => parent?.mediaType === 'image',
       description: 'Upload the mobile version of the hero video (9:16 recommended)',
-    }),
-    defineField({
-      name: 'fallbackImage',
-      title: 'Fallback Image',
-      type: 'image',
-      options: {
-        hotspot: true,
-      },
-      description: 'This image will be shown while the video loads or if it fails to load',
-      fields: [
-        {
-          name: 'alt',
-          type: 'string',
-          title: 'Alternative Text',
-          description: 'Important for SEO and accessibility',
-          initialValue: 'Scotland landscapes',
-        },
-      ],
     }),
   ],
   preview: {
     select: {
       title: 'heading',
       subtitle: 'subheading',
-      media: 'fallbackImage',
+      media: 'heroImage',
     },
     prepare({title, subtitle, media}) {
       return {

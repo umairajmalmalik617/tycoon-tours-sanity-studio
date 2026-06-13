@@ -34,10 +34,7 @@ export default defineType({
     defineField({
       name: 'backgroundImage',
       title: 'Hero Background Image',
-      type: 'image',
-      options: {
-        hotspot: true, // Enable hotspot for more flexible cropping
-      },
+      type: 'customImage',
       description:
         'Large image that appears at the top of the contact page (recommended size: at least 1920×600px)',
     }),

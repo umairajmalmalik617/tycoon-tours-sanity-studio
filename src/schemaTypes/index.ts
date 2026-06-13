@@ -5,6 +5,7 @@ import faq from './documents/faq'
 import callToAction from './objects/callToAction'
 import heroSection from './objects/heroSection'
 import statsSection from './objects/statsSection'
+import customImage from './objects/customImage'
 import settings from './singletons/settings'
 import homePage from './singletons/homePage'
 import contactPage from './singletons/contactPage'
@@ -37,4 +38,5 @@ export const schemaTypes = [
   heroSection,
   statsSection,
   callToAction,
+  customImage,
 ]

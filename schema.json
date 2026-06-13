@@ -465,11 +465,154 @@
               },
               "optional": true
             },
+            "alt": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "string"
+              },
+              "optional": true
+            },
+            "objectFit": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "cover"
+                  },
+                  {
+                    "type": "string",
+                    "value": "contain"
+                  },
+                  {
+                    "type": "string",
+                    "value": "fill"
+                  },
+                  {
+                    "type": "string",
+                    "value": "scale-down"
+                  },
+                  {
+                    "type": "string",
+                    "value": "none"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "objectPosition": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "center"
+                  },
+                  {
+                    "type": "string",
+                    "value": "top"
+                  },
+                  {
+                    "type": "string",
+                    "value": "bottom"
+                  },
+                  {
+                    "type": "string",
+                    "value": "left"
+                  },
+                  {
+                    "type": "string",
+                    "value": "right"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "aspectRatio": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "auto"
+                  },
+                  {
+                    "type": "string",
+                    "value": "1/1"
+                  },
+                  {
+                    "type": "string",
+                    "value": "16/9"
+                  },
+                  {
+                    "type": "string",
+                    "value": "4/3"
+                  },
+                  {
+                    "type": "string",
+                    "value": "3/4"
+                  },
+                  {
+                    "type": "string",
+                    "value": "9/16"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "layout": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "full"
+                  },
+                  {
+                    "type": "string",
+                    "value": "custom"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "customWidth": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "string"
+              },
+              "optional": true
+            },
+            "alignment": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "left"
+                  },
+                  {
+                    "type": "string",
+                    "value": "center"
+                  },
+                  {
+                    "type": "string",
+                    "value": "right"
+                  }
+                ]
+              },
+              "optional": true
+            },
             "_type": {
               "type": "objectAttribute",
               "value": {
                 "type": "string",
-                "value": "image"
+                "value": "customImage"
               }
             }
           }
@@ -709,11 +852,154 @@
               },
               "optional": true
             },
+            "alt": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "string"
+              },
+              "optional": true
+            },
+            "objectFit": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "cover"
+                  },
+                  {
+                    "type": "string",
+                    "value": "contain"
+                  },
+                  {
+                    "type": "string",
+                    "value": "fill"
+                  },
+                  {
+                    "type": "string",
+                    "value": "scale-down"
+                  },
+                  {
+                    "type": "string",
+                    "value": "none"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "objectPosition": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "center"
+                  },
+                  {
+                    "type": "string",
+                    "value": "top"
+                  },
+                  {
+                    "type": "string",
+                    "value": "bottom"
+                  },
+                  {
+                    "type": "string",
+                    "value": "left"
+                  },
+                  {
+                    "type": "string",
+                    "value": "right"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "aspectRatio": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "auto"
+                  },
+                  {
+                    "type": "string",
+                    "value": "1/1"
+                  },
+                  {
+                    "type": "string",
+                    "value": "16/9"
+                  },
+                  {
+                    "type": "string",
+                    "value": "4/3"
+                  },
+                  {
+                    "type": "string",
+                    "value": "3/4"
+                  },
+                  {
+                    "type": "string",
+                    "value": "9/16"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "layout": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "full"
+                  },
+                  {
+                    "type": "string",
+                    "value": "custom"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "customWidth": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "string"
+              },
+              "optional": true
+            },
+            "alignment": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "left"
+                  },
+                  {
+                    "type": "string",
+                    "value": "center"
+                  },
+                  {
+                    "type": "string",
+                    "value": "right"
+                  }
+                ]
+              },
+              "optional": true
+            },
             "_type": {
               "type": "objectAttribute",
               "value": {
                 "type": "string",
-                "value": "image"
+                "value": "customImage"
               }
             }
           }
@@ -955,7 +1241,98 @@
                     },
                     "optional": true
                   },
-                  "sizeMode": {
+                  "objectFit": {
+                    "type": "objectAttribute",
+                    "value": {
+                      "type": "union",
+                      "of": [
+                        {
+                          "type": "string",
+                          "value": "cover"
+                        },
+                        {
+                          "type": "string",
+                          "value": "contain"
+                        },
+                        {
+                          "type": "string",
+                          "value": "fill"
+                        },
+                        {
+                          "type": "string",
+                          "value": "scale-down"
+                        },
+                        {
+                          "type": "string",
+                          "value": "none"
+                        }
+                      ]
+                    },
+                    "optional": true
+                  },
+                  "objectPosition": {
+                    "type": "objectAttribute",
+                    "value": {
+                      "type": "union",
+                      "of": [
+                        {
+                          "type": "string",
+                          "value": "center"
+                        },
+                        {
+                          "type": "string",
+                          "value": "top"
+                        },
+                        {
+                          "type": "string",
+                          "value": "bottom"
+                        },
+                        {
+                          "type": "string",
+                          "value": "left"
+                        },
+                        {
+                          "type": "string",
+                          "value": "right"
+                        }
+                      ]
+                    },
+                    "optional": true
+                  },
+                  "aspectRatio": {
+                    "type": "objectAttribute",
+                    "value": {
+                      "type": "union",
+                      "of": [
+                        {
+                          "type": "string",
+                          "value": "auto"
+                        },
+                        {
+                          "type": "string",
+                          "value": "1/1"
+                        },
+                        {
+                          "type": "string",
+                          "value": "16/9"
+                        },
+                        {
+                          "type": "string",
+                          "value": "4/3"
+                        },
+                        {
+                          "type": "string",
+                          "value": "3/4"
+                        },
+                        {
+                          "type": "string",
+                          "value": "9/16"
+                        }
+                      ]
+                    },
+                    "optional": true
+                  },
+                  "layout": {
                     "type": "objectAttribute",
                     "value": {
                       "type": "union",
@@ -972,6 +1349,13 @@
                     },
                     "optional": true
                   },
+                  "customWidth": {
+                    "type": "objectAttribute",
+                    "value": {
+                      "type": "string"
+                    },
+                    "optional": true
+                  },
                   "alignment": {
                     "type": "objectAttribute",
                     "value": {
@@ -979,11 +1363,11 @@
                       "of": [
                         {
                           "type": "string",
-                          "value": "center"
+                          "value": "left"
                         },
                         {
                           "type": "string",
-                          "value": "left"
+                          "value": "center"
                         },
                         {
                           "type": "string",
@@ -993,42 +1377,11 @@
                     },
                     "optional": true
                   },
-                  "customWidth": {
-                    "type": "objectAttribute",
-                    "value": {
-                      "type": "string"
-                    },
-                    "optional": true
-                  },
-                  "customHeight": {
-                    "type": "objectAttribute",
-                    "value": {
-                      "type": "string"
-                    },
-                    "optional": true
-                  },
-                  "objectFit": {
-                    "type": "objectAttribute",
-                    "value": {
-                      "type": "union",
-                      "of": [
-                        {
-                          "type": "string",
-                          "value": "contain"
-                        },
-                        {
-                          "type": "string",
-                          "value": "cover"
-                        }
-                      ]
-                    },
-                    "optional": true
-                  },
                   "_type": {
                     "type": "objectAttribute",
                     "value": {
                       "type": "string",
-                      "value": "image"
+                      "value": "customImage"
                     }
                   }
                 },
@@ -1151,11 +1504,154 @@
               },
               "optional": true
             },
+            "alt": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "string"
+              },
+              "optional": true
+            },
+            "objectFit": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "cover"
+                  },
+                  {
+                    "type": "string",
+                    "value": "contain"
+                  },
+                  {
+                    "type": "string",
+                    "value": "fill"
+                  },
+                  {
+                    "type": "string",
+                    "value": "scale-down"
+                  },
+                  {
+                    "type": "string",
+                    "value": "none"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "objectPosition": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "center"
+                  },
+                  {
+                    "type": "string",
+                    "value": "top"
+                  },
+                  {
+                    "type": "string",
+                    "value": "bottom"
+                  },
+                  {
+                    "type": "string",
+                    "value": "left"
+                  },
+                  {
+                    "type": "string",
+                    "value": "right"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "aspectRatio": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "auto"
+                  },
+                  {
+                    "type": "string",
+                    "value": "1/1"
+                  },
+                  {
+                    "type": "string",
+                    "value": "16/9"
+                  },
+                  {
+                    "type": "string",
+                    "value": "4/3"
+                  },
+                  {
+                    "type": "string",
+                    "value": "3/4"
+                  },
+                  {
+                    "type": "string",
+                    "value": "9/16"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "layout": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "full"
+                  },
+                  {
+                    "type": "string",
+                    "value": "custom"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "customWidth": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "string"
+              },
+              "optional": true
+            },
+            "alignment": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "left"
+                  },
+                  {
+                    "type": "string",
+                    "value": "center"
+                  },
+                  {
+                    "type": "string",
+                    "value": "right"
+                  }
+                ]
+              },
+              "optional": true
+            },
             "_type": {
               "type": "objectAttribute",
               "value": {
                 "type": "string",
-                "value": "image"
+                "value": "customImage"
               }
             }
           }
@@ -1309,11 +1805,154 @@
                       },
                       "optional": true
                     },
+                    "alt": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "string"
+                      },
+                      "optional": true
+                    },
+                    "objectFit": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "union",
+                        "of": [
+                          {
+                            "type": "string",
+                            "value": "cover"
+                          },
+                          {
+                            "type": "string",
+                            "value": "contain"
+                          },
+                          {
+                            "type": "string",
+                            "value": "fill"
+                          },
+                          {
+                            "type": "string",
+                            "value": "scale-down"
+                          },
+                          {
+                            "type": "string",
+                            "value": "none"
+                          }
+                        ]
+                      },
+                      "optional": true
+                    },
+                    "objectPosition": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "union",
+                        "of": [
+                          {
+                            "type": "string",
+                            "value": "center"
+                          },
+                          {
+                            "type": "string",
+                            "value": "top"
+                          },
+                          {
+                            "type": "string",
+                            "value": "bottom"
+                          },
+                          {
+                            "type": "string",
+                            "value": "left"
+                          },
+                          {
+                            "type": "string",
+                            "value": "right"
+                          }
+                        ]
+                      },
+                      "optional": true
+                    },
+                    "aspectRatio": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "union",
+                        "of": [
+                          {
+                            "type": "string",
+                            "value": "auto"
+                          },
+                          {
+                            "type": "string",
+                            "value": "1/1"
+                          },
+                          {
+                            "type": "string",
+                            "value": "16/9"
+                          },
+                          {
+                            "type": "string",
+                            "value": "4/3"
+                          },
+                          {
+                            "type": "string",
+                            "value": "3/4"
+                          },
+                          {
+                            "type": "string",
+                            "value": "9/16"
+                          }
+                        ]
+                      },
+                      "optional": true
+                    },
+                    "layout": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "union",
+                        "of": [
+                          {
+                            "type": "string",
+                            "value": "full"
+                          },
+                          {
+                            "type": "string",
+                            "value": "custom"
+                          }
+                        ]
+                      },
+                      "optional": true
+                    },
+                    "customWidth": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "string"
+                      },
+                      "optional": true
+                    },
+                    "alignment": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "union",
+                        "of": [
+                          {
+                            "type": "string",
+                            "value": "left"
+                          },
+                          {
+                            "type": "string",
+                            "value": "center"
+                          },
+                          {
+                            "type": "string",
+                            "value": "right"
+                          }
+                        ]
+                      },
+                      "optional": true
+                    },
                     "_type": {
                       "type": "objectAttribute",
                       "value": {
                         "type": "string",
-                        "value": "image"
+                        "value": "customImage"
                       }
                     }
                   }
@@ -1565,11 +2204,154 @@
               },
               "optional": true
             },
+            "alt": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "string"
+              },
+              "optional": true
+            },
+            "objectFit": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "cover"
+                  },
+                  {
+                    "type": "string",
+                    "value": "contain"
+                  },
+                  {
+                    "type": "string",
+                    "value": "fill"
+                  },
+                  {
+                    "type": "string",
+                    "value": "scale-down"
+                  },
+                  {
+                    "type": "string",
+                    "value": "none"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "objectPosition": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "center"
+                  },
+                  {
+                    "type": "string",
+                    "value": "top"
+                  },
+                  {
+                    "type": "string",
+                    "value": "bottom"
+                  },
+                  {
+                    "type": "string",
+                    "value": "left"
+                  },
+                  {
+                    "type": "string",
+                    "value": "right"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "aspectRatio": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "auto"
+                  },
+                  {
+                    "type": "string",
+                    "value": "1/1"
+                  },
+                  {
+                    "type": "string",
+                    "value": "16/9"
+                  },
+                  {
+                    "type": "string",
+                    "value": "4/3"
+                  },
+                  {
+                    "type": "string",
+                    "value": "3/4"
+                  },
+                  {
+                    "type": "string",
+                    "value": "9/16"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "layout": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "full"
+                  },
+                  {
+                    "type": "string",
+                    "value": "custom"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "customWidth": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "string"
+              },
+              "optional": true
+            },
+            "alignment": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "left"
+                  },
+                  {
+                    "type": "string",
+                    "value": "center"
+                  },
+                  {
+                    "type": "string",
+                    "value": "right"
+                  }
+                ]
+              },
+              "optional": true
+            },
             "_type": {
               "type": "objectAttribute",
               "value": {
                 "type": "string",
-                "value": "image"
+                "value": "customImage"
               }
             }
           }
@@ -1634,11 +2416,154 @@
                       },
                       "optional": true
                     },
+                    "alt": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "string"
+                      },
+                      "optional": true
+                    },
+                    "objectFit": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "union",
+                        "of": [
+                          {
+                            "type": "string",
+                            "value": "cover"
+                          },
+                          {
+                            "type": "string",
+                            "value": "contain"
+                          },
+                          {
+                            "type": "string",
+                            "value": "fill"
+                          },
+                          {
+                            "type": "string",
+                            "value": "scale-down"
+                          },
+                          {
+                            "type": "string",
+                            "value": "none"
+                          }
+                        ]
+                      },
+                      "optional": true
+                    },
+                    "objectPosition": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "union",
+                        "of": [
+                          {
+                            "type": "string",
+                            "value": "center"
+                          },
+                          {
+                            "type": "string",
+                            "value": "top"
+                          },
+                          {
+                            "type": "string",
+                            "value": "bottom"
+                          },
+                          {
+                            "type": "string",
+                            "value": "left"
+                          },
+                          {
+                            "type": "string",
+                            "value": "right"
+                          }
+                        ]
+                      },
+                      "optional": true
+                    },
+                    "aspectRatio": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "union",
+                        "of": [
+                          {
+                            "type": "string",
+                            "value": "auto"
+                          },
+                          {
+                            "type": "string",
+                            "value": "1/1"
+                          },
+                          {
+                            "type": "string",
+                            "value": "16/9"
+                          },
+                          {
+                            "type": "string",
+                            "value": "4/3"
+                          },
+                          {
+                            "type": "string",
+                            "value": "3/4"
+                          },
+                          {
+                            "type": "string",
+                            "value": "9/16"
+                          }
+                        ]
+                      },
+                      "optional": true
+                    },
+                    "layout": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "union",
+                        "of": [
+                          {
+                            "type": "string",
+                            "value": "full"
+                          },
+                          {
+                            "type": "string",
+                            "value": "custom"
+                          }
+                        ]
+                      },
+                      "optional": true
+                    },
+                    "customWidth": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "string"
+                      },
+                      "optional": true
+                    },
+                    "alignment": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "union",
+                        "of": [
+                          {
+                            "type": "string",
+                            "value": "left"
+                          },
+                          {
+                            "type": "string",
+                            "value": "center"
+                          },
+                          {
+                            "type": "string",
+                            "value": "right"
+                          }
+                        ]
+                      },
+                      "optional": true
+                    },
                     "_type": {
                       "type": "objectAttribute",
                       "value": {
                         "type": "string",
-                        "value": "image"
+                        "value": "customImage"
                       }
                     }
                   }
@@ -2060,11 +2985,147 @@
               },
               "optional": true
             },
+            "objectFit": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "cover"
+                  },
+                  {
+                    "type": "string",
+                    "value": "contain"
+                  },
+                  {
+                    "type": "string",
+                    "value": "fill"
+                  },
+                  {
+                    "type": "string",
+                    "value": "scale-down"
+                  },
+                  {
+                    "type": "string",
+                    "value": "none"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "objectPosition": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "center"
+                  },
+                  {
+                    "type": "string",
+                    "value": "top"
+                  },
+                  {
+                    "type": "string",
+                    "value": "bottom"
+                  },
+                  {
+                    "type": "string",
+                    "value": "left"
+                  },
+                  {
+                    "type": "string",
+                    "value": "right"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "aspectRatio": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "auto"
+                  },
+                  {
+                    "type": "string",
+                    "value": "1/1"
+                  },
+                  {
+                    "type": "string",
+                    "value": "16/9"
+                  },
+                  {
+                    "type": "string",
+                    "value": "4/3"
+                  },
+                  {
+                    "type": "string",
+                    "value": "3/4"
+                  },
+                  {
+                    "type": "string",
+                    "value": "9/16"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "layout": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "full"
+                  },
+                  {
+                    "type": "string",
+                    "value": "custom"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "customWidth": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "string"
+              },
+              "optional": true
+            },
+            "alignment": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "left"
+                  },
+                  {
+                    "type": "string",
+                    "value": "center"
+                  },
+                  {
+                    "type": "string",
+                    "value": "right"
+                  }
+                ]
+              },
+              "optional": true
+            },
             "_type": {
               "type": "objectAttribute",
               "value": {
                 "type": "string",
-                "value": "image"
+                "value": "customImage"
               }
             }
           }
@@ -2124,11 +3185,154 @@
                 },
                 "optional": true
               },
+              "alt": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "string"
+                },
+                "optional": true
+              },
+              "objectFit": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "union",
+                  "of": [
+                    {
+                      "type": "string",
+                      "value": "cover"
+                    },
+                    {
+                      "type": "string",
+                      "value": "contain"
+                    },
+                    {
+                      "type": "string",
+                      "value": "fill"
+                    },
+                    {
+                      "type": "string",
+                      "value": "scale-down"
+                    },
+                    {
+                      "type": "string",
+                      "value": "none"
+                    }
+                  ]
+                },
+                "optional": true
+              },
+              "objectPosition": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "union",
+                  "of": [
+                    {
+                      "type": "string",
+                      "value": "center"
+                    },
+                    {
+                      "type": "string",
+                      "value": "top"
+                    },
+                    {
+                      "type": "string",
+                      "value": "bottom"
+                    },
+                    {
+                      "type": "string",
+                      "value": "left"
+                    },
+                    {
+                      "type": "string",
+                      "value": "right"
+                    }
+                  ]
+                },
+                "optional": true
+              },
+              "aspectRatio": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "union",
+                  "of": [
+                    {
+                      "type": "string",
+                      "value": "auto"
+                    },
+                    {
+                      "type": "string",
+                      "value": "1/1"
+                    },
+                    {
+                      "type": "string",
+                      "value": "16/9"
+                    },
+                    {
+                      "type": "string",
+                      "value": "4/3"
+                    },
+                    {
+                      "type": "string",
+                      "value": "3/4"
+                    },
+                    {
+                      "type": "string",
+                      "value": "9/16"
+                    }
+                  ]
+                },
+                "optional": true
+              },
+              "layout": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "union",
+                  "of": [
+                    {
+                      "type": "string",
+                      "value": "full"
+                    },
+                    {
+                      "type": "string",
+                      "value": "custom"
+                    }
+                  ]
+                },
+                "optional": true
+              },
+              "customWidth": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "string"
+                },
+                "optional": true
+              },
+              "alignment": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "union",
+                  "of": [
+                    {
+                      "type": "string",
+                      "value": "left"
+                    },
+                    {
+                      "type": "string",
+                      "value": "center"
+                    },
+                    {
+                      "type": "string",
+                      "value": "right"
+                    }
+                  ]
+                },
+                "optional": true
+              },
               "_type": {
                 "type": "objectAttribute",
                 "value": {
                   "type": "string",
-                  "value": "image"
+                  "value": "customImage"
                 }
               }
             },
@@ -2497,11 +3701,154 @@
               },
               "optional": true
             },
+            "alt": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "string"
+              },
+              "optional": true
+            },
+            "objectFit": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "cover"
+                  },
+                  {
+                    "type": "string",
+                    "value": "contain"
+                  },
+                  {
+                    "type": "string",
+                    "value": "fill"
+                  },
+                  {
+                    "type": "string",
+                    "value": "scale-down"
+                  },
+                  {
+                    "type": "string",
+                    "value": "none"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "objectPosition": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "center"
+                  },
+                  {
+                    "type": "string",
+                    "value": "top"
+                  },
+                  {
+                    "type": "string",
+                    "value": "bottom"
+                  },
+                  {
+                    "type": "string",
+                    "value": "left"
+                  },
+                  {
+                    "type": "string",
+                    "value": "right"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "aspectRatio": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "auto"
+                  },
+                  {
+                    "type": "string",
+                    "value": "1/1"
+                  },
+                  {
+                    "type": "string",
+                    "value": "16/9"
+                  },
+                  {
+                    "type": "string",
+                    "value": "4/3"
+                  },
+                  {
+                    "type": "string",
+                    "value": "3/4"
+                  },
+                  {
+                    "type": "string",
+                    "value": "9/16"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "layout": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "full"
+                  },
+                  {
+                    "type": "string",
+                    "value": "custom"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "customWidth": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "string"
+              },
+              "optional": true
+            },
+            "alignment": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "left"
+                  },
+                  {
+                    "type": "string",
+                    "value": "center"
+                  },
+                  {
+                    "type": "string",
+                    "value": "right"
+                  }
+                ]
+              },
+              "optional": true
+            },
             "_type": {
               "type": "objectAttribute",
               "value": {
                 "type": "string",
-                "value": "image"
+                "value": "customImage"
               }
             }
           }
@@ -2692,11 +4039,154 @@
                       },
                       "optional": true
                     },
+                    "alt": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "string"
+                      },
+                      "optional": true
+                    },
+                    "objectFit": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "union",
+                        "of": [
+                          {
+                            "type": "string",
+                            "value": "cover"
+                          },
+                          {
+                            "type": "string",
+                            "value": "contain"
+                          },
+                          {
+                            "type": "string",
+                            "value": "fill"
+                          },
+                          {
+                            "type": "string",
+                            "value": "scale-down"
+                          },
+                          {
+                            "type": "string",
+                            "value": "none"
+                          }
+                        ]
+                      },
+                      "optional": true
+                    },
+                    "objectPosition": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "union",
+                        "of": [
+                          {
+                            "type": "string",
+                            "value": "center"
+                          },
+                          {
+                            "type": "string",
+                            "value": "top"
+                          },
+                          {
+                            "type": "string",
+                            "value": "bottom"
+                          },
+                          {
+                            "type": "string",
+                            "value": "left"
+                          },
+                          {
+                            "type": "string",
+                            "value": "right"
+                          }
+                        ]
+                      },
+                      "optional": true
+                    },
+                    "aspectRatio": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "union",
+                        "of": [
+                          {
+                            "type": "string",
+                            "value": "auto"
+                          },
+                          {
+                            "type": "string",
+                            "value": "1/1"
+                          },
+                          {
+                            "type": "string",
+                            "value": "16/9"
+                          },
+                          {
+                            "type": "string",
+                            "value": "4/3"
+                          },
+                          {
+                            "type": "string",
+                            "value": "3/4"
+                          },
+                          {
+                            "type": "string",
+                            "value": "9/16"
+                          }
+                        ]
+                      },
+                      "optional": true
+                    },
+                    "layout": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "union",
+                        "of": [
+                          {
+                            "type": "string",
+                            "value": "full"
+                          },
+                          {
+                            "type": "string",
+                            "value": "custom"
+                          }
+                        ]
+                      },
+                      "optional": true
+                    },
+                    "customWidth": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "string"
+                      },
+                      "optional": true
+                    },
+                    "alignment": {
+                      "type": "objectAttribute",
+                      "value": {
+                        "type": "union",
+                        "of": [
+                          {
+                            "type": "string",
+                            "value": "left"
+                          },
+                          {
+                            "type": "string",
+                            "value": "center"
+                          },
+                          {
+                            "type": "string",
+                            "value": "right"
+                          }
+                        ]
+                      },
+                      "optional": true
+                    },
                     "_type": {
                       "type": "objectAttribute",
                       "value": {
                         "type": "string",
-                        "value": "image"
+                        "value": "customImage"
                       }
                     }
                   }
@@ -3144,11 +4634,154 @@
               },
               "optional": true
             },
+            "alt": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "string"
+              },
+              "optional": true
+            },
+            "objectFit": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "cover"
+                  },
+                  {
+                    "type": "string",
+                    "value": "contain"
+                  },
+                  {
+                    "type": "string",
+                    "value": "fill"
+                  },
+                  {
+                    "type": "string",
+                    "value": "scale-down"
+                  },
+                  {
+                    "type": "string",
+                    "value": "none"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "objectPosition": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "center"
+                  },
+                  {
+                    "type": "string",
+                    "value": "top"
+                  },
+                  {
+                    "type": "string",
+                    "value": "bottom"
+                  },
+                  {
+                    "type": "string",
+                    "value": "left"
+                  },
+                  {
+                    "type": "string",
+                    "value": "right"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "aspectRatio": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "auto"
+                  },
+                  {
+                    "type": "string",
+                    "value": "1/1"
+                  },
+                  {
+                    "type": "string",
+                    "value": "16/9"
+                  },
+                  {
+                    "type": "string",
+                    "value": "4/3"
+                  },
+                  {
+                    "type": "string",
+                    "value": "3/4"
+                  },
+                  {
+                    "type": "string",
+                    "value": "9/16"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "layout": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "full"
+                  },
+                  {
+                    "type": "string",
+                    "value": "custom"
+                  }
+                ]
+              },
+              "optional": true
+            },
+            "customWidth": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "string"
+              },
+              "optional": true
+            },
+            "alignment": {
+              "type": "objectAttribute",
+              "value": {
+                "type": "union",
+                "of": [
+                  {
+                    "type": "string",
+                    "value": "left"
+                  },
+                  {
+                    "type": "string",
+                    "value": "center"
+                  },
+                  {
+                    "type": "string",
+                    "value": "right"
+                  }
+                ]
+              },
+              "optional": true
+            },
             "_type": {
               "type": "objectAttribute",
               "value": {
                 "type": "string",
-                "value": "image"
+                "value": "customImage"
               }
             }
           }
@@ -3344,11 +4977,154 @@
                     },
                     "optional": true
                   },
+                  "alt": {
+                    "type": "objectAttribute",
+                    "value": {
+                      "type": "string"
+                    },
+                    "optional": true
+                  },
+                  "objectFit": {
+                    "type": "objectAttribute",
+                    "value": {
+                      "type": "union",
+                      "of": [
+                        {
+                          "type": "string",
+                          "value": "cover"
+                        },
+                        {
+                          "type": "string",
+                          "value": "contain"
+                        },
+                        {
+                          "type": "string",
+                          "value": "fill"
+                        },
+                        {
+                          "type": "string",
+                          "value": "scale-down"
+                        },
+                        {
+                          "type": "string",
+                          "value": "none"
+                        }
+                      ]
+                    },
+                    "optional": true
+                  },
+                  "objectPosition": {
+                    "type": "objectAttribute",
+                    "value": {
+                      "type": "union",
+                      "of": [
+                        {
+                          "type": "string",
+                          "value": "center"
+                        },
+                        {
+                          "type": "string",
+                          "value": "top"
+                        },
+                        {
+                          "type": "string",
+                          "value": "bottom"
+                        },
+                        {
+                          "type": "string",
+                          "value": "left"
+                        },
+                        {
+                          "type": "string",
+                          "value": "right"
+                        }
+                      ]
+                    },
+                    "optional": true
+                  },
+                  "aspectRatio": {
+                    "type": "objectAttribute",
+                    "value": {
+                      "type": "union",
+                      "of": [
+                        {
+                          "type": "string",
+                          "value": "auto"
+                        },
+                        {
+                          "type": "string",
+                          "value": "1/1"
+                        },
+                        {
+                          "type": "string",
+                          "value": "16/9"
+                        },
+                        {
+                          "type": "string",
+                          "value": "4/3"
+                        },
+                        {
+                          "type": "string",
+                          "value": "3/4"
+                        },
+                        {
+                          "type": "string",
+                          "value": "9/16"
+                        }
+                      ]
+                    },
+                    "optional": true
+                  },
+                  "layout": {
+                    "type": "objectAttribute",
+                    "value": {
+                      "type": "union",
+                      "of": [
+                        {
+                          "type": "string",
+                          "value": "full"
+                        },
+                        {
+                          "type": "string",
+                          "value": "custom"
+                        }
+                      ]
+                    },
+                    "optional": true
+                  },
+                  "customWidth": {
+                    "type": "objectAttribute",
+                    "value": {
+                      "type": "string"
+                    },
+                    "optional": true
+                  },
+                  "alignment": {
+                    "type": "objectAttribute",
+                    "value": {
+                      "type": "union",
+                      "of": [
+                        {
+                          "type": "string",
+                          "value": "left"
+                        },
+                        {
+                          "type": "string",
+                          "value": "center"
+                        },
+                        {
+                          "type": "string",
+                          "value": "right"
+                        }
+                      ]
+                    },
+                    "optional": true
+                  },
                   "_type": {
                     "type": "objectAttribute",
                     "value": {
                       "type": "string",
-                      "value": "image"
+                      "value": "customImage"
                     }
                   }
                 }
@@ -3769,11 +5545,154 @@
                 },
                 "optional": true
               },
+              "alt": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "string"
+                },
+                "optional": true
+              },
+              "objectFit": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "union",
+                  "of": [
+                    {
+                      "type": "string",
+                      "value": "cover"
+                    },
+                    {
+                      "type": "string",
+                      "value": "contain"
+                    },
+                    {
+                      "type": "string",
+                      "value": "fill"
+                    },
+                    {
+                      "type": "string",
+                      "value": "scale-down"
+                    },
+                    {
+                      "type": "string",
+                      "value": "none"
+                    }
+                  ]
+                },
+                "optional": true
+              },
+              "objectPosition": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "union",
+                  "of": [
+                    {
+                      "type": "string",
+                      "value": "center"
+                    },
+                    {
+                      "type": "string",
+                      "value": "top"
+                    },
+                    {
+                      "type": "string",
+                      "value": "bottom"
+                    },
+                    {
+                      "type": "string",
+                      "value": "left"
+                    },
+                    {
+                      "type": "string",
+                      "value": "right"
+                    }
+                  ]
+                },
+                "optional": true
+              },
+              "aspectRatio": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "union",
+                  "of": [
+                    {
+                      "type": "string",
+                      "value": "auto"
+                    },
+                    {
+                      "type": "string",
+                      "value": "1/1"
+                    },
+                    {
+                      "type": "string",
+                      "value": "16/9"
+                    },
+                    {
+                      "type": "string",
+                      "value": "4/3"
+                    },
+                    {
+                      "type": "string",
+                      "value": "3/4"
+                    },
+                    {
+                      "type": "string",
+                      "value": "9/16"
+                    }
+                  ]
+                },
+                "optional": true
+              },
+              "layout": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "union",
+                  "of": [
+                    {
+                      "type": "string",
+                      "value": "full"
+                    },
+                    {
+                      "type": "string",
+                      "value": "custom"
+                    }
+                  ]
+                },
+                "optional": true
+              },
+              "customWidth": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "string"
+                },
+                "optional": true
+              },
+              "alignment": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "union",
+                  "of": [
+                    {
+                      "type": "string",
+                      "value": "left"
+                    },
+                    {
+                      "type": "string",
+                      "value": "center"
+                    },
+                    {
+                      "type": "string",
+                      "value": "right"
+                    }
+                  ]
+                },
+                "optional": true
+              },
               "_type": {
                 "type": "objectAttribute",
                 "value": {
                   "type": "string",
-                  "value": "image"
+                  "value": "customImage"
                 }
               }
             }
@@ -3831,14 +5750,362 @@
                 },
                 "optional": true
               },
+              "alt": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "string"
+                },
+                "optional": true
+              },
+              "objectFit": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "union",
+                  "of": [
+                    {
+                      "type": "string",
+                      "value": "cover"
+                    },
+                    {
+                      "type": "string",
+                      "value": "contain"
+                    },
+                    {
+                      "type": "string",
+                      "value": "fill"
+                    },
+                    {
+                      "type": "string",
+                      "value": "scale-down"
+                    },
+                    {
+                      "type": "string",
+                      "value": "none"
+                    }
+                  ]
+                },
+                "optional": true
+              },
+              "objectPosition": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "union",
+                  "of": [
+                    {
+                      "type": "string",
+                      "value": "center"
+                    },
+                    {
+                      "type": "string",
+                      "value": "top"
+                    },
+                    {
+                      "type": "string",
+                      "value": "bottom"
+                    },
+                    {
+                      "type": "string",
+                      "value": "left"
+                    },
+                    {
+                      "type": "string",
+                      "value": "right"
+                    }
+                  ]
+                },
+                "optional": true
+              },
+              "aspectRatio": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "union",
+                  "of": [
+                    {
+                      "type": "string",
+                      "value": "auto"
+                    },
+                    {
+                      "type": "string",
+                      "value": "1/1"
+                    },
+                    {
+                      "type": "string",
+                      "value": "16/9"
+                    },
+                    {
+                      "type": "string",
+                      "value": "4/3"
+                    },
+                    {
+                      "type": "string",
+                      "value": "3/4"
+                    },
+                    {
+                      "type": "string",
+                      "value": "9/16"
+                    }
+                  ]
+                },
+                "optional": true
+              },
+              "layout": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "union",
+                  "of": [
+                    {
+                      "type": "string",
+                      "value": "full"
+                    },
+                    {
+                      "type": "string",
+                      "value": "custom"
+                    }
+                  ]
+                },
+                "optional": true
+              },
+              "customWidth": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "string"
+                },
+                "optional": true
+              },
+              "alignment": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "union",
+                  "of": [
+                    {
+                      "type": "string",
+                      "value": "left"
+                    },
+                    {
+                      "type": "string",
+                      "value": "center"
+                    },
+                    {
+                      "type": "string",
+                      "value": "right"
+                    }
+                  ]
+                },
+                "optional": true
+              },
               "_type": {
                 "type": "objectAttribute",
                 "value": {
                   "type": "string",
-                  "value": "image"
+                  "value": "customImage"
                 }
               }
             }
+          },
+          "optional": true
+        }
+      }
+    }
+  },
+  {
+    "name": "customImage",
+    "type": "type",
+    "value": {
+      "type": "object",
+      "attributes": {
+        "_type": {
+          "type": "objectAttribute",
+          "value": {
+            "type": "string",
+            "value": "customImage"
+          }
+        },
+        "asset": {
+          "type": "objectAttribute",
+          "value": {
+            "type": "object",
+            "attributes": {
+              "_ref": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "string"
+                }
+              },
+              "_type": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "string",
+                  "value": "reference"
+                }
+              },
+              "_weak": {
+                "type": "objectAttribute",
+                "value": {
+                  "type": "boolean"
+                },
+                "optional": true
+              }
+            },
+            "dereferencesTo": "sanity.imageAsset"
+          },
+          "optional": true
+        },
+        "hotspot": {
+          "type": "objectAttribute",
+          "value": {
+            "type": "inline",
+            "name": "sanity.imageHotspot"
+          },
+          "optional": true
+        },
+        "crop": {
+          "type": "objectAttribute",
+          "value": {
+            "type": "inline",
+            "name": "sanity.imageCrop"
+          },
+          "optional": true
+        },
+        "alt": {
+          "type": "objectAttribute",
+          "value": {
+            "type": "string"
+          },
+          "optional": true
+        },
+        "objectFit": {
+          "type": "objectAttribute",
+          "value": {
+            "type": "union",
+            "of": [
+              {
+                "type": "string",
+                "value": "cover"
+              },
+              {
+                "type": "string",
+                "value": "contain"
+              },
+              {
+                "type": "string",
+                "value": "fill"
+              },
+              {
+                "type": "string",
+                "value": "scale-down"
+              },
+              {
+                "type": "string",
+                "value": "none"
+              }
+            ]
+          },
+          "optional": true
+        },
+        "objectPosition": {
+          "type": "objectAttribute",
+          "value": {
+            "type": "union",
+            "of": [
+              {
+                "type": "string",
+                "value": "center"
+              },
+              {
+                "type": "string",
+                "value": "top"
+              },
+              {
+                "type": "string",
+                "value": "bottom"
+              },
+              {
+                "type": "string",
+                "value": "left"
+              },
+              {
+                "type": "string",
+                "value": "right"
+              }
+            ]
+          },
+          "optional": true
+        },
+        "aspectRatio": {
+          "type": "objectAttribute",
+          "value": {
+            "type": "union",
+            "of": [
+              {
+                "type": "string",
+                "value": "auto"
+              },
+              {
+                "type": "string",
+                "value": "1/1"
+              },
+              {
+                "type": "string",
+                "value": "16/9"
+              },
+              {
+                "type": "string",
+                "value": "4/3"
+              },
+              {
+                "type": "string",
+                "value": "3/4"
+              },
+              {
+                "type": "string",
+                "value": "9/16"
+              }
+            ]
+          },
+          "optional": true
+        },
+        "layout": {
+          "type": "objectAttribute",
+          "value": {
+            "type": "union",
+            "of": [
+              {
+                "type": "string",
+                "value": "full"
+              },
+              {
+                "type": "string",
+                "value": "custom"
+              }
+            ]
+          },
+          "optional": true
+        },
+        "customWidth": {
+          "type": "objectAttribute",
+          "value": {
+            "type": "string"
+          },
+          "optional": true
+        },
+        "alignment": {
+          "type": "objectAttribute",
+          "value": {
+            "type": "union",
+            "of": [
+              {
+                "type": "string",
+                "value": "left"
+              },
+              {
+                "type": "string",
+                "value": "center"
+              },
+              {
+                "type": "string",
+                "value": "right"
+              }
+            ]
           },
           "optional": true
         }
@@ -4008,6 +6275,31 @@
           },
           "optional": true
         },
+        "mediaType": {
+          "type": "objectAttribute",
+          "value": {
+            "type": "union",
+            "of": [
+              {
+                "type": "string",
+                "value": "video"
+              },
+              {
+                "type": "string",
+                "value": "image"
+              }
+            ]
+          },
+          "optional": true
+        },
+        "heroImage": {
+          "type": "objectAttribute",
+          "value": {
+            "type": "inline",
+            "name": "customImage"
+          },
+          "optional": true
+        },
         "desktopVideo": {
           "type": "objectAttribute",
           "value": {
@@ -4099,75 +6391,6 @@
             }
           },
           "optional": true
-        },
-        "fallbackImage": {
-          "type": "objectAttribute",
-          "value": {
-            "type": "object",
-            "attributes": {
-              "asset": {
-                "type": "objectAttribute",
-                "value": {
-                  "type": "object",
-                  "attributes": {
-                    "_ref": {
-                      "type": "objectAttribute",
-                      "value": {
-                        "type": "string"
-                      }
-                    },
-                    "_type": {
-                      "type": "objectAttribute",
-                      "value": {
-                        "type": "string",
-                        "value": "reference"
-                      }
-                    },
-                    "_weak": {
-                      "type": "objectAttribute",
-                      "value": {
-                        "type": "boolean"
-                      },
-                      "optional": true
-                    }
-                  },
-                  "dereferencesTo": "sanity.imageAsset"
-                },
-                "optional": true
-              },
-              "hotspot": {
-                "type": "objectAttribute",
-                "value": {
-                  "type": "inline",
-                  "name": "sanity.imageHotspot"
-                },
-                "optional": true
-              },
-              "crop": {
-                "type": "objectAttribute",
-                "value": {
-                  "type": "inline",
-                  "name": "sanity.imageCrop"
-                },
-                "optional": true
-              },
-              "alt": {
-                "type": "objectAttribute",
-                "value": {
-                  "type": "string"
-                },
-                "optional": true
-              },
-              "_type": {
-                "type": "objectAttribute",
-                "value": {
-                  "type": "string",
-                  "value": "image"
-                }
-              }
-            }
-          },
-          "optional": true
         }
       }
     }
@@ -4252,30 +6475,7 @@
       "openingHours": {
         "type": "objectAttribute",
         "value": {
-          "type": "object",
-          "attributes": {
-            "weekdayHours": {
-              "type": "objectAttribute",
-              "value": {
-                "type": "string"
-              },
-              "optional": true
-            },
-            "saturdayHours": {
-              "type": "objectAttribute",
-              "value": {
-                "type": "string"
-              },
-              "optional": true
-            },
-            "sundayHours": {
-              "type": "objectAttribute",
-              "value": {
-                "type": "string"
-              },
-              "optional": true
-            }
-          }
+          "type": "string"
         },
         "optional": true
       },

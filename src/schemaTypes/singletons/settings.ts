@@ -82,31 +82,10 @@ export default defineType({
     defineField({
       name: 'openingHours',
       title: 'Opening Hours',
-      type: 'object',
+      type: 'string',
       group: 'location',
-      fields: [
-        {
-          name: 'weekdayHours',
-          title: 'Monday to Friday',
-          type: 'string',
-          description: 'E.g. 9:00 AM - 6:00 PM',
-          initialValue: '9:00 AM - 6:00 PM',
-        },
-        {
-          name: 'saturdayHours',
-          title: 'Saturday',
-          type: 'string',
-          description: 'E.g. 10:00 AM - 4:00 PM or Closed',
-          initialValue: '10:00 AM - 4:00 PM',
-        },
-        {
-          name: 'sundayHours',
-          title: 'Sunday',
-          type: 'string',
-          description: 'E.g. 11:00 AM - 3:00 PM or Closed',
-          initialValue: 'Closed',
-        },
-      ],
+      description: 'E.g. Monday to Sunday: 9:00 AM - 6:00 PM',
+      initialValue: 'Monday to Sunday: 9:00 AM - 6:00 PM',
     }),
     defineField({
       name: 'googleMapsEmbed',

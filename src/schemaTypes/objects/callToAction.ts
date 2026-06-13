@@ -26,20 +26,14 @@ export default defineType({
     defineField({
       name: 'backgroundImage',
       title: 'Background Image',
-      type: 'image',
-      options: {
-        hotspot: true,
-      },
+      type: 'customImage',
       description: 'Optional: Add a background image to enhance the visual appeal',
     }),
 
     defineField({
       name: 'featuredImage',
       title: 'Featured Image',
-      type: 'image',
-      options: {
-        hotspot: true,
-      },
+      type: 'customImage',
       description: 'Image to display alongside the CTA text',
     }),
   ],

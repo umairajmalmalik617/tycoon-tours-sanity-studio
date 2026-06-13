@@ -23,10 +23,7 @@ export const servicesPage = defineType({
     defineField({
       name: "heroImage",
       title: "Hero Background Image",
-      type: "image",
-      options: {
-        hotspot: true,
-      },
+      type: "customImage",
     }),
     defineField({
       name: "introHeading",
@@ -87,10 +84,7 @@ export const servicesPage = defineType({
             defineField({
               name: "image",
               title: "Service Image",
-              type: "image",
-              options: {
-                hotspot: true,
-              },
+              type: "customImage",
               validation: (rule) => rule.required(),
             }),
           ],

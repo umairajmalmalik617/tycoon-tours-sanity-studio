@@ -162,26 +162,25 @@ export default defineType({
     defineField({
       name: 'coverImage',
       title: 'Cover Image',
-      type: 'image',
-      options: {
-        hotspot: true,
+      type: 'customImage',
+      initialValue: {
+        objectFit: 'contain',
       },
       validation: (Rule) => Rule.required(),
-      fields: [
-        {
-          name: 'alt',
-          type: 'string',
-          title: 'Alternative Text',
-          description: 'Important for SEO and accessibility',
-        },
-      ],
       group: 'media',
     }),
     defineField({
       name: 'gallery',
       title: 'Gallery Images',
       type: 'array',
-      of: [{type: 'image', options: {hotspot: true}}],
+      of: [
+        {
+          type: 'customImage',
+          initialValue: {
+            objectFit: 'contain',
+          },
+        },
+      ],
       validation: (Rule) => Rule.min(2),
       group: 'media',
     }),
