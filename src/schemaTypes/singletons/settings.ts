@@ -30,6 +30,14 @@ export default defineType({
       title: 'Social Media',
     },
     {
+      name: 'branding',
+      title: 'Branding',
+    },
+    {
+      name: 'refundPolicy',
+      title: 'Refund & Cancellation Policy',
+    },
+    {
       name: 'seo',
       title: 'SEO & Metadata',
     },
@@ -92,6 +100,17 @@ export default defineType({
       type: 'string',
       group: 'contact',
       validation: (Rule) => Rule.email(),
+    }),
+
+    // Branding
+    defineField({
+      name: 'logo',
+      title: 'Logo',
+      type: 'image',
+      group: 'branding',
+      options: {
+        hotspot: true,
+      },
     }),
 
     // Location & Hours
@@ -165,6 +184,16 @@ export default defineType({
       ],
     }),
 
+    // Refund & Cancellation Policy
+    defineField({
+      name: 'refundRules',
+      title: 'Refund Rules',
+      type: 'array',
+      of: [{type: 'refundRule'}],
+      description: 'Define your custom refund rules based on timelines.',
+      group: 'refundPolicy',
+    }),
+
     // SEO & Metadata
     defineField({
       name: 'siteTitle',
@@ -180,6 +209,15 @@ export default defineType({
       group: 'seo',
     }),
     defineField({
+      name: 'metadataBase',
+      title: 'Metadata Base URL',
+      type: 'url',
+      group: 'seo',
+      description: 'The base URL for all metadata. Example: https://www.tycoontours.co.uk',
+      validation: (Rule) => Rule.uri({scheme: ['https', 'http']}),
+      initialValue: 'https://tycoontours.co.uk',
+    }),
+    defineField({
       name: 'ogImage',
       title: 'Open Graph Image',
       type: 'image',
@@ -190,13 +228,6 @@ export default defineType({
           name: 'alt',
           title: 'Alt Text',
           type: 'string',
-        }),
-        defineField({
-          name: 'metadataBase',
-          title: 'Metadata Base URL',
-          type: 'url',
-          description: 'Optional. Example: https://www.tycoontours.com',
-          validation: (Rule) => Rule.uri({scheme: ['https', 'http']}),
         }),
       ],
     }),

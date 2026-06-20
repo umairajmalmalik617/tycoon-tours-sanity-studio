@@ -9,6 +9,7 @@ import {
   EnvelopeIcon,
   PinIcon,
   ThListIcon,
+  EarthGlobeIcon,
 } from '@sanity/icons'
 
 export const structure = (S: StructureBuilder) => {
@@ -43,6 +44,10 @@ export const structure = (S: StructureBuilder) => {
                 .icon(DocumentIcon)
                 .child(S.document().schemaType('priceGuidePage').documentId('priceGuidePage')),
               S.listItem()
+                .title('Terms & Conditions Page')
+                .icon(DocumentIcon)
+                .child(S.document().schemaType('termsPage').documentId('termsPage')),
+              S.listItem()
                 .title('Tours Page')
                 .icon(DocumentIcon)
                 .child(S.document().schemaType('toursPage').documentId('toursPage')),
@@ -74,6 +79,10 @@ export const structure = (S: StructureBuilder) => {
                 .title('Settings')
                 .icon(CogIcon)
                 .child(S.document().schemaType('settings').documentId('settings')),
+              S.listItem()
+                .title('Global Content')
+                .icon(EarthGlobeIcon)
+                .child(S.document().schemaType('globalContent').documentId('globalContent')),
             ]),
         ),
 

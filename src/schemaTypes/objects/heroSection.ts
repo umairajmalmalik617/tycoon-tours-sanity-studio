@@ -49,6 +49,14 @@ export default defineType({
         accept: 'video/*',
       },
       hidden: ({parent}) => parent?.mediaType === 'image',
+      validation: (rule) =>
+        rule.custom((value, context: any) => {
+          const parent = context.parent
+          if (parent?.mediaType === 'video' && !value) {
+            return 'Desktop video is required when Hero Media Type is set to Video'
+          }
+          return true
+        }),
       description: 'Upload the desktop version of the hero video (16:9 recommended)',
     }),
     defineField({
@@ -59,6 +67,14 @@ export default defineType({
         accept: 'video/*',
       },
       hidden: ({parent}) => parent?.mediaType === 'image',
+      validation: (rule) =>
+        rule.custom((value, context: any) => {
+          const parent = context.parent
+          if (parent?.mediaType === 'video' && !value) {
+            return 'Mobile video is required when Hero Media Type is set to Video'
+          }
+          return true
+        }),
       description: 'Upload the mobile version of the hero video (9:16 recommended)',
     }),
   ],

@@ -38,6 +38,22 @@ function resolveHref(documentType?: string, slug?: string): string | undefined {
       return slug ? `/posts/${slug}` : undefined
     case 'page':
       return slug ? `/${slug}` : undefined
+    case 'homePage':
+      return '/'
+    case 'aboutPage':
+      return '/about'
+    case 'servicesPage':
+      return '/services'
+    case 'galleryPage':
+      return '/gallery'
+    case 'contactPage':
+      return '/contact'
+    case 'priceGuidePage':
+      return '/price-guide'
+    case 'termsPage':
+      return '/terms'
+    case 'toursPage':
+      return '/tours'
     default:
       console.warn('Invalid document type:', documentType)
       return undefined
@@ -90,6 +106,10 @@ export default defineConfig({
             filter: `_type == "priceGuidePage"`,
           },
           {
+            route: '/terms',
+            filter: `_type == "termsPage"`,
+          },
+          {
             route: '/',
             filter: `_type == "homePage"`,
           },
@@ -114,9 +134,39 @@ export default defineConfig({
             message: 'This document is used on the Services page',
             tone: 'positive',
           }),
+          aboutPage: defineLocations({
+            locations: [{ title: 'About', href: '/about' }],
+            message: 'This document is used on the About page',
+            tone: 'positive',
+          }),
+          galleryPage: defineLocations({
+            locations: [{ title: 'Gallery', href: '/gallery' }],
+            message: 'This document is used on the Gallery page',
+            tone: 'positive',
+          }),
+          contactPage: defineLocations({
+            locations: [{ title: 'Contact', href: '/contact' }],
+            message: 'This document is used on the Contact page',
+            tone: 'positive',
+          }),
+          toursPage: defineLocations({
+            locations: [{ title: 'Tours', href: '/tours' }],
+            message: 'This document is used on the Tours page',
+            tone: 'positive',
+          }),
           priceGuidePage: defineLocations({
             locations: [{ title: 'Price Guide', href: '/price-guide' }],
             message: 'This document is used on the Price Guide page',
+            tone: 'positive',
+          }),
+          termsPage: defineLocations({
+            locations: [{ title: 'Terms and Conditions', href: '/terms' }],
+            message: 'This document is used on the Terms and Conditions page',
+            tone: 'positive',
+          }),
+          homePage: defineLocations({
+            locations: [{ title: 'Home', href: '/' }],
+            message: 'This document is used on the Home page',
             tone: 'positive',
           }),
           page: defineLocations({

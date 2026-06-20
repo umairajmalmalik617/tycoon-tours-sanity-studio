@@ -24,7 +24,7 @@ export default defineType({
     },
     {
       name: 'features',
-      title: 'Why Choose Us',
+      title: 'Why Book With Us',
     },
     {
       name: 'stats',
@@ -163,90 +163,25 @@ export default defineType({
       ],
     }),
     defineField({
-      name: 'whyChooseUs',
-      title: 'Why Choose Us Section',
+      name: 'whyBook',
+      title: 'Why Book With Us',
       type: 'object',
-      group: 'features', // Assign to a group
+      group: 'features',
+      description:
+        'Headings and backgrounds are page-specific. Features are managed in Global Content.',
       fields: [
         {
           name: 'heading',
           title: 'Heading',
           type: 'string',
-          initialValue: 'Why Choose Tycoon Tours',
+          initialValue: 'Why Book With Us',
         },
         {
           name: 'subheading',
           title: 'Subheading',
           type: 'text',
           rows: 2,
-          initialValue:
-            "We're committed to providing exceptional Scottish tour experiences with attention to detail and customer satisfaction.",
-        },
-        {
-          name: 'features',
-          title: 'Features',
-          type: 'array',
-          of: [
-            {
-              type: 'object',
-              fields: [
-                {
-                  name: 'icon',
-                  title: 'Icon',
-                  type: 'string',
-                  options: {
-                    list: [
-                      {title: 'Map Pin', value: 'MapPin'},
-                      {title: 'Award', value: 'Award'},
-                      {title: 'Heart', value: 'Heart'},
-                      {title: 'Clock', value: 'Clock'},
-                      {title: 'Shield Check', value: 'ShieldCheck'},
-                      {title: 'Credit Card', value: 'CreditCard'},
-                      {title: 'Users', value: 'Users'},
-                      {title: 'Star', value: 'Star'},
-                      {title: 'Compass', value: 'Compass'},
-                      {title: 'Camera', value: 'Camera'},
-                    ],
-                    layout: 'dropdown',
-                  },
-                  validation: (rule) => rule.required(),
-                },
-                {
-                  name: 'title',
-                  title: 'Title',
-                  type: 'string',
-                  validation: (rule) => rule.required(),
-                },
-                {
-                  name: 'description',
-                  title: 'Description',
-                  type: 'text',
-                  rows: 2,
-                  validation: (rule) => rule.required(),
-                },
-              ],
-              preview: {
-                select: {
-                  title: 'title',
-                  subtitle: 'description',
-                  icon: 'icon',
-                },
-                prepare({title, subtitle, icon}) {
-                  return {
-                    title: title || 'Feature',
-                    subtitle: subtitle,
-                    media: icon
-                      ? () => {
-                          // This is just a placeholder for the icon in the studio UI
-                          return <span style={{fontSize: '1.5rem'}}>🔹</span>
-                        }
-                      : undefined,
-                  }
-                },
-              },
-            },
-          ],
-          validation: (rule) => rule.required().min(3).max(9),
+          initialValue: 'Everything you need for the perfect Scottish adventure',
         },
       ],
     }),
@@ -254,7 +189,9 @@ export default defineType({
       name: 'stats',
       title: 'Stats Section',
       type: 'object',
-      group: 'stats', // Assign to a group
+      group: 'stats',
+      description:
+        'Statistics are managed in Global Content. Use these fields to override visuals for this page.',
       fields: [
         defineField({
           name: 'heading',
@@ -263,71 +200,15 @@ export default defineType({
           initialValue: 'Trusted by travelers worldwide',
         }),
         defineField({
-          name: 'items',
-          title: 'Stat Items',
-          type: 'array',
-          of: [
-            {
-              type: 'object',
-              fields: [
-                {
-                  name: 'label',
-                  title: 'Label',
-                  type: 'string',
-                  validation: (Rule) => Rule.required(),
-                },
-                {
-                  name: 'value',
-                  title: 'Value',
-                  type: 'number',
-                  validation: (Rule) => Rule.required().positive().precision(0),
-                },
-                {
-                  name: 'icon',
-                  title: 'Icon',
-                  type: 'string',
-                  options: {
-                    list: [
-                      {title: 'Users', value: 'Users'},
-                      {title: 'Globe', value: 'Globe'},
-                      {title: 'Thumbs Up', value: 'ThumbsUp'},
-                      {title: 'Calendar', value: 'Calendar'},
-                      {title: 'Star', value: 'Star'},
-                      {title: 'Map', value: 'MapPin'},
-                      {title: 'Clock', value: 'Clock'},
-                      {title: 'Heart', value: 'Heart'},
-                      {title: 'Award', value: 'Award'},
-                      {title: 'Camera', value: 'Camera'},
-                    ],
-                    layout: 'dropdown',
-                  },
-                  validation: (Rule) => Rule.required(),
-                },
-                {
-                  name: 'suffix',
-                  title: 'Value Suffix',
-                  type: 'string',
-                  description: 'Add a suffix like "+", "k", "%" after the number',
-                  initialValue: '+',
-                },
-              ],
-              preview: {
-                select: {
-                  title: 'label',
-                  subtitle: 'value',
-                  icon: 'icon',
-                },
-                prepare({title, subtitle, icon}) {
-                  return {
-                    title: title || 'Stat',
-                    subtitle: `${subtitle || 0}${icon ? ` • ${icon}` : ''}`,
-                    media: () => <span style={{fontSize: '1.5rem'}}>📊</span>,
-                  }
-                },
-              },
-            },
-          ],
-          validation: (Rule) => Rule.required().min(1).max(4),
+          name: 'subheading',
+          title: 'Subheading',
+          type: 'text',
+          rows: 2,
+        }),
+        defineField({
+          name: 'backgroundImage',
+          title: 'Background Image',
+          type: 'customImage',
         }),
       ],
     }),

@@ -101,6 +101,27 @@ export const servicesPage = defineType({
       title: "Call to Action Text",
       type: "text",
     }),
+    defineField({
+      name: 'whyBook',
+      title: 'Why Book Section',
+      type: 'object',
+      description: 'Headings and backgrounds are page-specific. Features are managed in Global Content.',
+      fields: [
+        {
+          name: 'heading',
+          title: 'Heading',
+          type: 'string',
+          initialValue: 'Why Book With Us',
+        },
+        {
+          name: 'subheading',
+          title: 'Subheading',
+          type: 'text',
+          rows: 2,
+          initialValue: 'Everything you need for the perfect Scottish adventure',
+        },
+      ],
+    }),
   ],
   preview: {
     prepare() {

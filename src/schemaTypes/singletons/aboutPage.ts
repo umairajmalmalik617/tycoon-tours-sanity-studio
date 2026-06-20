@@ -7,7 +7,6 @@ export default defineType({
   type: 'document',
   icon: InfoOutlineIcon,
   // Make it a singleton
-  __experimental_actions: ['update', 'publish' /* 'create', 'delete' */],
   // Always use "aboutPage" as the document ID
   initialValue: {
     _id: 'aboutPage',
@@ -253,127 +252,42 @@ export default defineType({
       initialValue: 'Our Experience By Numbers',
     }),
     defineField({
-      name: 'statsBackgroundImage',
-      title: 'Stats Background Image',
-      type: 'image',
-      options: {
-        hotspot: true,
-      },
+      name: 'statsSubheading',
+      title: 'Stats Section Subheading',
+      type: 'text',
+      rows: 2,
       group: 'stats',
-      description: 'Background image for the stats section',
     }),
     defineField({
-      name: 'stats',
-      title: 'Statistics',
-      type: 'array',
-      of: [
-        {
-          type: 'object',
-          fields: [
-            {
-              name: 'value',
-              title: 'Value',
-              type: 'string',
-              validation: (Rule) => Rule.required(),
-              description: 'The number/value to display (e.g. "10+", "1000+")',
-            },
-            {
-              name: 'label',
-              title: 'Label',
-              type: 'string',
-              validation: (Rule) => Rule.required(),
-              description: 'Description of what the number represents (e.g. "Years of Service")',
-            },
-          ],
-          preview: {
-            select: {
-              title: 'value',
-              subtitle: 'label',
-            },
-          },
-        },
-      ],
+      name: 'statsBackgroundImage',
+      title: 'Stats Background Image',
+      type: 'customImage',
       group: 'stats',
-      validation: (Rule) => Rule.min(1).max(6),
+      description: 'Background image for the stats section',
     }),
 
     // Why Book Section
     defineField({
-      name: 'whyBookHeading',
-      title: 'Why Book Section Heading',
-      type: 'string',
+      name: 'whyBook',
+      title: 'Why Book Section',
+      type: 'object',
       group: 'whyBook',
-      initialValue: 'Why Book With Us',
-    }),
-    defineField({
-      name: 'whyBookSubheading',
-      title: 'Why Book Section Subheading',
-      type: 'text',
-      rows: 2,
-      group: 'whyBook',
-      initialValue: 'Everything you need for the perfect Scottish adventure',
-    }),
-    defineField({
-      name: 'whyBookBackgroundImage',
-      title: 'Why Book Background Image',
-      type: 'image',
-      options: {
-        hotspot: true,
-      },
-      group: 'whyBook',
-      description: 'Background image for the Why Book section',
-    }),
-    defineField({
-      name: 'whyBookFeatures',
-      title: 'Why Book Features',
-      type: 'array',
-      of: [
+      description: 'Headings and backgrounds are page-specific. Features are managed in Global Content.',
+      fields: [
         {
-          type: 'object',
-          fields: [
-            {
-              name: 'name',
-              title: 'Name',
-              type: 'string',
-              validation: (Rule) => Rule.required(),
-            },
-            {
-              name: 'description',
-              title: 'Description',
-              type: 'text',
-              rows: 2,
-              validation: (Rule) => Rule.required(),
-            },
-            {
-              name: 'icon',
-              title: 'Icon',
-              type: 'string',
-              options: {
-                list: [
-                  {title: 'Users', value: 'Users'},
-                  {title: 'Calendar', value: 'Calendar'},
-                  {title: 'Headphones', value: 'Headphones'},
-                  {title: 'Award', value: 'Award'},
-                  {title: 'Shield', value: 'Shield'},
-                  {title: 'CreditCard', value: 'CreditCard'},
-                  {title: 'Map', value: 'Map'},
-                  {title: 'Star', value: 'Star'},
-                  {title: 'Heart', value: 'Heart'},
-                ],
-              },
-              validation: (Rule) => Rule.required(),
-            },
-          ],
-          preview: {
-            select: {
-              title: 'name',
-              subtitle: 'description',
-              media: 'icon',
-            },
-          },
+          name: 'heading',
+          title: 'Heading',
+          type: 'string',
+          initialValue: 'Why Book With Us',
+        },
+        {
+          name: 'subheading',
+          title: 'Subheading',
+          type: 'text',
+          rows: 2,
+          initialValue: 'Everything you need for the perfect Scottish adventure',
         },
       ],
-      group: 'whyBook',
     }),
   ],
   preview: {
