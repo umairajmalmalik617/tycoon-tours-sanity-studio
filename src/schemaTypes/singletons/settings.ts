@@ -163,6 +163,7 @@ export default defineType({
                   {title: 'Instagram', value: 'instagram'},
                   {title: 'YouTube', value: 'youtube'},
                   {title: 'LinkedIn', value: 'linkedin'},
+                  {title: 'TikTok', value: 'tiktok'},
                 ],
                 layout: 'dropdown',
               },
